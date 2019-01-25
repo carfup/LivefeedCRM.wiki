@@ -1,7 +1,7 @@
 # Welcome to the LivefeedCRM wiki!
 
 **Quick demo:**
-![](https://carfupstorage.blob.core.windows.net/sharex/2019-01-25_09-03-03.gif)
+![https://carfupstorage.blob.core.windows.net/sharex/2019-01-25_09-03-03.gif](https://carfupstorage.blob.core.windows.net/sharex/2019-01-25_09-03-03.gif)
 
 You can see that each time i create/update/assign or even delete a record, a new line appears in the dashboard as well as some stats on the charts below it.
 
