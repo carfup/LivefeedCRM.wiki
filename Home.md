@@ -1,5 +1,7 @@
 # Welcome to the LivefeedCRM wiki!
 
+[**Download the package here**](https://github.com/carfup/LivefeedCRM/releases)
+
 **Quick demo:**
 ![](https://carfupstorage.blob.core.windows.net/sharex/2019-01-25_09-03-03.gif)
 [(see the animation fullscreen)](https://carfupstorage.blob.core.windows.net/sharex/2019-01-25_09-03-03.gif)
