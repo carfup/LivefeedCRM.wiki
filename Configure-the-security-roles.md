@@ -1,4 +1,4 @@
-In the solution you will have access to two security roles : 
+In the solution you will have access to three security roles : 
 
 * Livefeed Admin : which will provide you all permissions for the Livefeed configuration and event entities.
 Basically, you will be able to do what you want.
