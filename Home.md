@@ -13,6 +13,8 @@ You can see that each time i create/update/assign or even delete a record, a new
 - [What is really recorded on the Livefeed events?](https://github.com/carfup/LivefeedCRM/wiki/What-is-really-recorded-on-the-Livefeed-events%3F)
 - [How to use the dashboards ?](https://github.com/carfup/LivefeedCRM/wiki/How-to-use-the-dashboards-%3F)
 - [Configure the security roles](https://github.com/carfup/LivefeedCRM/wiki/Configure-the-security-roles)
+- [Save your storage](https://github.com/carfup/LivefeedCRM/wiki/Save-your-storage-!)
 - [**Download the package here**](https://github.com/carfup/LivefeedCRM/releases)
+
 
 Enjoy !
